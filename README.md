@@ -1,8 +1,8 @@
 # Rodrigo Brizola
 
-### Cloud Computing | Cybersecurity | IT Infrastructure | Python
+### Cloud Computing | IT Infrastructure | Cybersecurity | DevOps Fundamentals
 
-**Open to Junior-Level Opportunities | Brazil**
+**AWS re/Start Student | Open to Junior-Level Opportunities | Brazil**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Profile-0077B5?style=for-the-badge)](https://www.linkedin.com/in/rodrigobrizola/)
 [![Google Skills](https://img.shields.io/badge/Google_Skills-Learning_Profile-4285F4?style=for-the-badge)](https://www.skills.google/public_profiles/63feb863-89f6-4de0-979e-04d34e326766)
@@ -12,17 +12,36 @@
 
 ## About Me
 
-IT student and aspiring technology professional focused on Cloud Computing, Cybersecurity, IT Infrastructure, Technical Support, Data Analytics and Process Automation.
+IT student transitioning into Cloud Computing and IT Infrastructure, currently participating in the AWS re/Start program at Escola da Nuvem.
 
-Currently developing practical skills through independent open-source projects, technical training and hands-on learning.
+Technical education in Systems Development, Information Technology, Internet Technologies and Business Administration.
 
-My goal is to contribute to technology teams by applying analytical thinking, problem-solving skills, continuous improvement and software engineering fundamentals.
+Previous professional experience in logistics, operational monitoring, process management and problem-solving.
 
-Open to junior-level opportunities and professional development in Information Technology.
+Currently developing hands-on skills in AWS, Google Cloud, Linux, Cybersecurity, Infrastructure as Code and Automation through technical training, cloud laboratories and portfolio projects.
 
----
+My goal is to combine operational experience, analytical thinking and technical knowledge to contribute to reliable, secure and scalable technology solutions.
 
 ## Technical Skills
+
+### Infrastructure as Code and Automation — Learning
+
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+### AWS Services — Hands-on Learning
+
+- Amazon EC2
+- Amazon S3
+- Amazon VPC
+- AWS IAM
+- Amazon CloudWatch
+- Elastic Load Balancing (ELB)
+- EC2 Auto Scaling
+- Application Load Balancer (ALB)
+- Security Groups
+- Launch Templates
+- Amazon Machine Images (AMI)
 
 ### Programming and Automation
 
@@ -51,7 +70,6 @@ Open to junior-level opportunities and professional development in Information T
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 ![Unittest](https://img.shields.io/badge/Unittest-Automated_Testing-2EA44F?style=for-the-badge)
 
----
 
 ## Areas of Interest
 
@@ -67,9 +85,54 @@ Open to junior-level opportunities and professional development in Information T
 - Data Analytics
 - Continuous Integration (CI)
 
----
 
-## Featured Project
+## Featured Projects
+
+### AWS High Availability & Auto Scaling
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+A cloud infrastructure portfolio project based on a hands-on AWS re/Start laboratory focused on high availability, load balancing, horizontal scalability and infrastructure monitoring.
+
+#### Architecture
+
+![AWS Architecture](https://raw.githubusercontent.com/Rodrigobr01/aws-high-availability-auto-scaling/main/architecture/aws-architecture.png)
+
+#### Key Features
+
+- Multi-AZ cloud infrastructure.
+- Amazon EC2 Auto Scaling.
+- Application Load Balancer.
+- Amazon CloudWatch monitoring.
+- Target Tracking Scaling Policy.
+- VPC and private subnets.
+- Health checks and target groups.
+- Technical documentation and troubleshooting.
+- Terraform Infrastructure as Code example.
+- Bash infrastructure validation script.
+
+#### Observed Laboratory Results
+
+| Metric | Result |
+|---|---|
+| Initial EC2 instances | 2 |
+| Maximum EC2 instances reached | 4 |
+| Capacity increase | 100% |
+| Healthy targets at peak | 4/4 |
+| CPU utilization reported by the application | 88% |
+| Availability Zones | 2 |
+| Target average CPU utilization | 50% |
+
+**Technology Stack:** AWS, Amazon EC2, Elastic Load Balancing, Auto Scaling, CloudWatch, VPC, Terraform, Bash, Git and GitHub.
+
+**Project Repository:**
+
+https://github.com/Rodrigobr01/aws-high-availability-auto-scaling
+
+**Validation Status:** AWS Console laboratory results were observed and documented. Terraform and Bash are complementary portfolio implementations and have not been validated against a live AWS deployment.
 
 ### Python Security Log Analyzer
 
@@ -132,18 +195,20 @@ This project uses synthetic data for educational purposes and professional portf
 
 ## Currently Learning
 
-- AWS Cloud Fundamentals
-- Amazon EC2
-- Amazon S3
-- Amazon VPC
-- AWS IAM
-- Amazon CloudWatch
+- AWS Cloud Architecture
+- High Availability and Scalability
+- Amazon EC2 and Auto Scaling
+- Elastic Load Balancing
+- Amazon CloudWatch and Monitoring
+- Infrastructure as Code with Terraform
+- Bash Scripting
 - Linux Administration
-- Network and Security Fundamentals
-- Python Automation
-- Cloud Infrastructure
-
----
+- Cloud Networking
+- Identity and Access Management
+- Cloud Security
+- Infrastructure Troubleshooting
+- DevOps Fundamentals
+- CI/CD Fundamentals
 
 ## Career Opportunities
 
